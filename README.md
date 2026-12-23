@@ -25,7 +25,7 @@
 
 | | |
 |---|---|
-| 🧑‍💼 **職業** | 創業者：佳慶不動產有限公司負責人（有巢氏房屋 宜蘭黎明國小加盟店）、悟饕便當泰山店經營者、留白創研有限公司總經理 |
+| 🧑‍💼 **職業** | 創業者：佳慶不動產有限公司負責人（有巢氏房屋 宜蘭黎明國小加盟店）、悟饕便當泰山店經營者 |
 | 💻 **技能** | 自學工程師：店裡用的系統都自己寫 |
 | 🧠 **天賦** | 看到重複的事就忍不住寫成程式 |
 | 🏍️ **坐騎** | 重機 |
@@ -47,7 +47,7 @@
 <td width="50%" valign="top">
 <img src="assets/heson.jpg" alt="HESON" width="160">
 
-**🧹 HESON 赫頌家事管理｜全台清潔服務**（自由島股份有限公司，負責人：黃詩晴）<br>
+**🧹 HESON 赫頌家事管理｜全台清潔服務**（自由島股份有限公司）<br>
 居家清潔（單次／定期）、大掃除與細清、裝潢後細清、搬家前後清潔、店面／辦公室清潔、垃圾清收，冰箱、窗簾、冷氣濾網、抽油煙機、除塵蟎、收納整理等都能加購。<br>
 拍照就能線上估價，正式報價單、清潔前後照片、LINE 一對一通知，夥伴都經過面試與良民證查核。<br>
 👉 [線上估價／預約](https://heson.zengzhisui.com/) ・ 官方 LINE：[**@138hvfmq**](https://line.me/R/ti/p/@138hvfmq)
@@ -72,7 +72,7 @@
 <tr>
 <td colspan="2" valign="top">
 
-**💡 留白事務所**（留白創研有限公司旗下品牌，負責人：陳品旭；林其衞任總經理）　網頁設計、遠端房仲助理、AI 落地。幫在地店家做網站，也幫房仲把雜事交給 AI。下面的開源工具都可以客製化 → LINE **林其衞（0928-880-392）**（[加好友](https://line.me/ti/p/xzHT2IywOM)）
+**💡 網頁設計與 AI 落地**　網頁設計、遠端房仲助理、AI 落地。幫在地店家做網站，也幫房仲把雜事交給 AI。下面的開源工具都可以客製化 → LINE **林其衞（0928-880-392）**（[加好友](https://line.me/ti/p/xzHT2IywOM)）
 </td>
 </tr>
 </table>
@@ -116,6 +116,7 @@
 | 工具 | 解決什麼問題 | 連結 |
 |---|---|---|
 | 🧠 **小店老闆的 AI 技能包**<br><sub>`tw-business-skills`</sub> | 裝進 Claude 就能用的 8 個技能：勞基法計薪排班檢核、法律紅旗檢查、房仲單據、會議紀錄整理、現金流試算等（法律類原則上僅供參考，請洽專業人士） | [原始碼](https://github.com/Larryveryhandsome/tw-business-skills) |
+| 🛡️ **防詐訊息檢查**<br><sub>`tw-scam-guard`</sub> | 貼上可疑訊息，離線告訴你像不像詐騙、為什麼、下一步怎麼做；訊息不會離開你的裝置（剛做好的第一版） | [線上使用](https://larryveryhandsome.github.io/tw-scam-guard/) ・ [原始碼](https://github.com/Larryveryhandsome/tw-scam-guard) |
 | 🎨 **油漆色號對照**<br><sub>`qicai-paint`</sub> | 跨品牌油漆色號對照：「這個顏色在別家叫什麼？」 | [線上試用](https://larryveryhandsome.github.io/qicai-paint/) ・ [原始碼](https://github.com/Larryveryhandsome/qicai-paint) |
 | 📋 **進度彙報產生器**<br><sub>`tw-progress-report`</sub> | 待辦、計畫、客戶追蹤自動遮名，一鍵產生 LINE 文字版 | [線上試用](https://larryveryhandsome.github.io/tw-progress-report/) ・ [原始碼](https://github.com/Larryveryhandsome/tw-progress-report) |
 | 📄 **PDF 轉圖片**<br><sub>`tw-pdf2jpg`</sub> | 全部在瀏覽器處理，合約謄本不用丟到別人網站 | [線上使用](https://larryveryhandsome.github.io/tw-pdf2jpg/) ・ [原始碼](https://github.com/Larryveryhandsome/tw-pdf2jpg) |
@@ -127,7 +128,7 @@
 
 | | | |
 |---|---|---|
-| 🌐 **網頁作品** | 留白事務所官網＋幫在地店家做的官網示範 | [留白事務所](https://larryveryhandsome.github.io/blank-office-site/) ・ [牙醫](https://larryveryhandsome.github.io/DENTAL-SAMPLE/) ・ [建案](https://larryveryhandsome.github.io/The-Time-of-Silence-SAMPLE/) |
+| 🌐 **網頁作品** | 幫在地店家做的官網示範 | [牙醫](https://larryveryhandsome.github.io/DENTAL-SAMPLE/) ・ [建案](https://larryveryhandsome.github.io/The-Time-of-Silence-SAMPLE/) |
 
 ### 🚧 下一批要開源的
 
