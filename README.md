@@ -1,21 +1,19 @@
 <div align="center">
 
-<img src="assets/avatar-comic.jpg" width="260" alt="林其衞">
+<img src="assets/avatar-2026.jpg" width="220" alt="林其衞">
 
-# 林其衞 Larry
+# 林其衞｜宜蘭 AI 創業
 
-**全員大逃跑!!!其衞創業中**
+**宜蘭人，顧三家店：房子、便當、家事**
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=700&size=24&pause=1400&color=C4983A&center=true&vCenter=true&width=640&lines=%E4%B8%80%E8%87%89%E6%AD%A3%E7%B6%93%EF%BC%8C%E6%BB%BF%E8%85%A6%E6%80%AA%E9%BB%9E%E5%AD%90%E3%80%82;%E5%B7%A5%E5%85%B7%E9%83%BD%E6%98%AF%E7%94%A8+Token+%E6%85%A2%E6%85%A2%E7%A3%A8%E5%87%BA%E4%BE%86%E7%9A%84%E3%80%82;%E8%AE%93+AI+%E5%B9%AB%E5%B0%8F%E5%BA%97%E9%A1%A7%E5%BA%97%E3%80%82" alt="一臉正經，滿腦怪點子。 工具都是用 Token 慢慢磨出來的。 讓 AI 幫小店顧店。">
+**店裡的雜事，我丟給 AI 做**
 
-**AI自動化落地磨人其衞**
+有用的、搞砸的，都寫在這裡
 
-**工具都是用 Token 慢慢磨出來的**
-
-<a href="https://line.me/ti/p/xzHT2IywOM"><img src="https://img.shields.io/badge/LINE-%E6%9E%97%E5%85%B6%E8%A1%9E%200928--880--392-06C755?logo=line&logoColor=white" alt="LINE 林其衞 0928-880-392"></a>
-<a href="https://qiwei.zengzhisui.com/"><img src="https://img.shields.io/badge/%E5%80%8B%E4%BA%BA%E4%B8%BB%E9%A0%81-qiwei.zengzhisui.com-C4983A" alt="個人主頁 qiwei.zengzhisui.com"></a>
-<img src="https://img.shields.io/badge/%E7%A8%8B%E5%BC%8F-%E5%85%A8%E9%9D%A0%E8%87%AA%E5%AD%B8-C4983A" alt="程式：全靠自學">
-<img src="https://img.shields.io/badge/%E4%B8%BB%E5%AD%90-Apple-8B5CF6" alt="主子：Apple">
+<a href="https://qiwei.zengzhisui.com/"><img src="https://img.shields.io/badge/%E6%88%91%E7%9A%84%E8%B3%87%E6%BA%90%EF%BC%8C%E5%84%98%E7%AE%A1%E6%8B%BF-qiwei.zengzhisui.com-FFD84A?labelColor=15171A" alt="我的資源，儘管拿 qiwei.zengzhisui.com"></a>
+<a href="https://line.me/ti/p/xzHT2IywOM"><img src="https://img.shields.io/badge/LINE-%E6%9E%97%E5%85%B6%E8%A1%9E%200928--880--392-FFD84A?logo=line&logoColor=white&labelColor=15171A" alt="LINE 林其衞 0928-880-392"></a>
+<a href="https://www.instagram.com/kiwi_theyilanrich/"><img src="https://img.shields.io/badge/Instagram-@kiwi__theyilanrich-FFD84A?labelColor=15171A" alt="Instagram @kiwi_theyilanrich"></a>
+<a href="https://www.threads.com/@yilansuperrich"><img src="https://img.shields.io/badge/Threads-@yilansuperrich-FFD84A?labelColor=15171A" alt="Threads @yilansuperrich"></a>
 
 </div>
 
