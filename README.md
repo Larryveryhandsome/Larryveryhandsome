@@ -11,7 +11,7 @@
 有用的、搞砸的，都寫在這裡
 
 <a href="https://qiwei.zengzhisui.com/"><img src="https://img.shields.io/badge/%E6%88%91%E7%9A%84%E8%B3%87%E6%BA%90%EF%BC%8C%E5%84%98%E7%AE%A1%E6%8B%BF-qiwei.zengzhisui.com-FFD84A?labelColor=15171A" alt="我的資源，儘管拿 qiwei.zengzhisui.com"></a>
-<a href="https://line.me/ti/p/xzHT2IywOM"><img src="https://img.shields.io/badge/LINE-%E6%9E%97%E5%85%B6%E8%A1%9E%200928--880--392-FFD84A?logo=line&logoColor=white&labelColor=15171A" alt="LINE 林其衞 0928-880-392"></a>
+<a href="https://line.me/R/ti/p/%40141bvcds"><img src="https://img.shields.io/badge/LINE-%E5%AE%98%E6%96%B9%E5%B8%B3%E8%99%9F%20%40141bvcds%EF%BC%88%E6%9E%97%E5%85%B6%E8%A1%9E%EF%BC%89%200928--880--392-FFD84A?logo=line&logoColor=white&labelColor=15171A" alt="LINE 官方帳號 @141bvcds（林其衞） 0928-880-392"></a>
 <a href="https://www.instagram.com/kiwi_theyilanrich/"><img src="https://img.shields.io/badge/Instagram-@kiwi__theyilanrich-FFD84A?labelColor=15171A" alt="Instagram @kiwi_theyilanrich"></a>
 <a href="https://www.threads.com/@yilansuperrich"><img src="https://img.shields.io/badge/Threads-@yilansuperrich-FFD84A?labelColor=15171A" alt="Threads @yilansuperrich"></a>
 
@@ -40,7 +40,7 @@
 **🏠 有巢氏房屋 宜蘭黎明國小加盟店**（佳慶不動產有限公司，負責人：林其衞）<br>
 📣 **招募店長、股東合作中！**<br>
 想在宜蘭做房仲、想帶店，或想一起投資經營的夥伴，歡迎來聊。店裡的客戶、物件、行程都有自己寫的 LINE 機器人＋中控台幫忙，不用一個人扛所有雜事。<br>
-👉 LINE：[**林其衞**](https://line.me/ti/p/xzHT2IywOM)・📞 0928-880-392
+👉 [**LINE 官方帳號 @141bvcds（林其衞）**](https://line.me/R/ti/p/%40141bvcds)・📞 0928-880-392
 </td>
 <td width="50%" valign="top">
 <img src="assets/heson.jpg" alt="HESON" width="160">
@@ -64,20 +64,20 @@
 
 **🛋️ 包租代管**<br>
 房東把房子交給我們打理，房子佈置得溫馨好住，讓租客住得安心、房東省心。服務範圍與費用 LINE 聊。<br>
-👉 LINE：[**林其衞**](https://line.me/ti/p/xzHT2IywOM)・📞 0928-880-392
+👉 [**LINE 官方帳號 @141bvcds（林其衞）**](https://line.me/R/ti/p/%40141bvcds)・📞 0928-880-392
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-**💡 網頁設計與 AI 落地**　網頁設計、遠端房仲助理、AI 落地。幫在地店家做網站，也幫房仲把雜事交給 AI。下面的開源工具都可以客製化 → LINE **林其衞（0928-880-392）**（[加好友](https://line.me/ti/p/xzHT2IywOM)）
+**💡 網頁設計與 AI 落地**　網頁設計、遠端房仲助理、AI 落地。幫在地店家做網站，也幫房仲把雜事交給 AI。下面的開源工具都可以客製化 → LINE 官方帳號 **@141bvcds（林其衞）**，電話 **0928-880-392**（[加好友](https://line.me/R/ti/p/%40141bvcds)）
 </td>
 </tr>
 </table>
 
 ## 🔧 我做的東西
 
-全部都先在自己的店裡用過，再整理成任何人都能用的開源版本（不含任何店家或客戶資料）。需要改成你們的版本 → LINE **林其衞（0928-880-392）**
+全部都先在自己的店裡用過，再整理成任何人都能用的開源版本（不含任何店家或客戶資料）。需要改成你們的版本 → LINE 官方帳號 **@141bvcds（林其衞）**，電話 **0928-880-392**
 
 ### 🏢 給店家用的營運系統
 
@@ -352,13 +352,13 @@
 ## 🤝 找我
 
 - 🌐 **個人主頁**：[qiwei.zengzhisui.com](https://qiwei.zengzhisui.com/)
-- 💬 **LINE**：[**林其衞**](https://line.me/ti/p/xzHT2IywOM)
+- 💬 [**LINE 官方帳號 @141bvcds（林其衞）**](https://line.me/R/ti/p/%40141bvcds)
 - 📞 **電話**：0928-880-392
 - 🐛 用我的開源專案遇到問題 → 到該專案開 Issue
 - 🏠 想在宜蘭買房、賣房，或想**當店長／股東合作** → 有巢氏房屋 宜蘭黎明國小店
 - 🧹 家事管理服務 → 赫頌家事管理官方 LINE [**@138hvfmq**](https://line.me/R/ti/p/@138hvfmq)
 - 🍱 宜蘭市訂便當（3 顆以上外送）→ 悟饕便當 泰山店
-- 🛋️ 房子想給人包租代管 → LINE 林其衞（0928-880-392）
-- 🛠️ 開源工具客製化 → LINE **林其衞（0928-880-392）**
+- 🛋️ 房子想給人包租代管 → LINE 官方帳號 @141bvcds（林其衞），電話 0928-880-392
+- 🛠️ 開源工具客製化 → LINE 官方帳號 **@141bvcds（林其衞）**，電話 **0928-880-392**
 
 <div align="center"><img src="assets/namecard.jpg" width="420" alt="名片"></div>
